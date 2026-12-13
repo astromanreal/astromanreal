@@ -5,7 +5,6 @@
 **Full Stack Web Developer | Building practical products and exploring cybersecurity**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-manish--pandey6569.vercel.app-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://manish-pandey6569.vercel.app/)
-[![GitHub followers](https://img.shields.io/github/followers/astromanreal?style=for-the-badge&logo=github)](https://github.com/astromanreal?tab=followers)
 
 </div>
 
